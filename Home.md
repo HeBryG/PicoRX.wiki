@@ -11,7 +11,7 @@ This documentation is split into two parts:
 
 ## Before You Begin
 
-Please read the [First steps](https://github.com/HeBryG/PicoRX/wiki/First-steps), [Intended use and Legality](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Intended-Use-and-Legality), and [Usage cautions](https://github.com/HeBryG/PicoRX/wiki/Usage-cautions) sections carefully. This will help you avoid damaging your device or encountering legal issues.
+Please read the [First steps](https://github.com/HeBryG/PicoRX/wiki/First-steps), and [Usage cautions](https://github.com/HeBryG/PicoRX/wiki/Usage-cautions) sections carefully. This will help you avoid damaging your device or encountering legal issues.
 
 Having problems? Check out the [Troubleshooting](https://github.com/HeBryG/PicoRX/wiki/Troubleshooting) guide for common issues.
 
