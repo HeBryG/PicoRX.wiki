@@ -10,7 +10,7 @@ This device is a DIY (Do-It-Yourself) kit. Please read this entire page carefull
 
 3. ## **RF Operation and Antennas**
 * **Never Transmit Without a Load:** This is the most critical caution. Do not key the transceiver (i.e., transmit) without a properly connected antenna or a dummy load. Transmitting into an open circuit (no load) can instantly and permanently destroy the final power amplifier (PA) stage.
-* **Use a Proper Antenna:** Use a 50-ohm antenna tuned to the operating frequency. An SWR (Standing Wave Ratio) of 1.5:1 or lower is recommended. High SWR can cause significant power loss and, more importantly, can damage the PA stage due to reflected power.
+* **Use a Proper Antenna:** Use a 50-ohm antenna tuned to the operating frequency. An SWR (Standing Wave Ratio) of 2:1 or lower is recommended. High SWR can cause significant power loss and, more importantly, can damage the PA stage due to reflected power.
 * **RF Exposure:** This device is a low-power (QRP) radio. However, it is good practice to avoid prolonged exposure to RF fields, especially at close distances to the antenna.
 
 4. ## **Legal and Regulatory Compliance**
